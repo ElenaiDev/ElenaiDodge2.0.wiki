@@ -8,12 +8,12 @@ Download the mod on [curseforge.](https://www.curseforge.com/minecraft/mc-mods/e
 
 ## Features
 * [Dodging](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Dodging)
-* Feathers
-* Steel Feathers
-* Potions
-* Enchantments
-* Mod Config
-* Particle Effects
+* [Feathers](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Feathers)
+* [Steel Feathers](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Steel-Feathers)
+* [Potions](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Potions)
+* [Enchantments](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Enchantments)
+* [Mod Config](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Mod-Config)
+* [Particle Effects](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Particle-Effects)
 
 ## Feature Requests and Bug Reporting
 Found an issue or want me to add something new? Post a feature request or issue [here](https://github.com/romanpretty/ElenaiDodge2.0/issues) so I can take a look!
