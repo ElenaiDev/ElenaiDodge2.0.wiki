@@ -8,9 +8,9 @@ Download the mod on [curseforge.](https://www.curseforge.com/minecraft/mc-mods/e
 * [Dodging](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Dodging)
 * Feathers
 * Armored Feathers
-* Adjusting Weight Values
 * Potions
 * Enchantments
+* Mod Config
 * Particle Effects
 
 ## Feature Requests and Bug Reporting
