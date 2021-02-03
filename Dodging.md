@@ -23,7 +23,7 @@ Don't like any of these? Just disable them in the [Mod Config](https://github.co
 ## Effects
 Dodging has positive and negative effects! This encourages the player to use it wisely during combat.
 * Dodging boosts the player
-* Dodging makes the player temporarily invulnerable to attack
+* Dodging makes the player temporarily invulnerable to attack **(I-Frames!)**
 * Dodging decreases the player's saturation
 * Dodging Depletes the player's [Dodge Feathers](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Feathers)
 
