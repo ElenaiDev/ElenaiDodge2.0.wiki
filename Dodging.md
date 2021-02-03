@@ -22,4 +22,8 @@ Don't like any of these? Just disable them in the Mod Config!
 
 ## Effects
 Dodging has positive and negative effects! This encourages the player to use it wisely during combat.
+* Dodging boosts the player
+* Dodging makes the player temporarily invulnerable to attack
+* Dodging decreases the player's saturation
+* Dodging Depletes the player's dodge feathers
 
