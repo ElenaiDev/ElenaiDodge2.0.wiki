@@ -22,6 +22,9 @@ Feathery II will give the player 8 additional feathers
 ### Endurance
 Gives the **Endurance** effect. This effect will lower the player's weight and in turn give them access to more feathers.
 
+Endurance I will eliminate 2 steel feathers.
+Endurance II will eliminate 4 steel feathers.
+
 * Recipe: Iron Feathery Ingot + Awkward Potion
 
 ### Weight
