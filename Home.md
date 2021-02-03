@@ -5,7 +5,7 @@ Elenai Dodge 2 is a seamlessly integrated dodge mechanic for Minecraft created b
 Download the mod on [curseforge.](https://www.curseforge.com/minecraft/mc-mods/elenai-dodge-2)
 
 ## Features
-* Dodging
+* [Dodging](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Dodging)
 * Feathers
 * Armored Feathers
 * Adjusting Weight Values
