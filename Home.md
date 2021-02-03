@@ -14,4 +14,7 @@ Download the mod on [curseforge.](https://www.curseforge.com/minecraft/mc-mods/e
 * Particle Effects
 
 ## Feature Requests and Bug Reporting
-Found an issue or want me to add something new? Post a feature request/issue [here](https://github.com/romanpretty/ElenaiDodge2.0/issues) so I can take a look!
+Found an issue or want me to add something new? Post a feature request or issue [here](https://github.com/romanpretty/ElenaiDodge2.0/issues) so I can take a look!
+
+## Support Me
+Want to support my work? I have a [Patreon](https://www.patreon.com/elenai)
