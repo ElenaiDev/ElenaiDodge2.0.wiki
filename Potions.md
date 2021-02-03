@@ -15,6 +15,7 @@ Gives the **Feathery** effect. A Potion of Feathers will increase the player's f
 ![](https://i.imgur.com/mirlcnj.png)
 
 Feathery I will give the player 4 additional feathers.
+
 Feathery II will give the player 8 additional feathers
 
 * Recipe: Gold Feathery Ingot + Awkward Potion
@@ -23,6 +24,7 @@ Feathery II will give the player 8 additional feathers
 Gives the **Endurance** effect. This effect will lower the player's weight and in turn give them access to more feathers.
 
 Endurance I will eliminate 2 steel feathers.
+
 Endurance II will eliminate 4 steel feathers.
 
 * Recipe: Iron Feathery Ingot + Awkward Potion
