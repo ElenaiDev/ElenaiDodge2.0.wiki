@@ -9,7 +9,7 @@ Download the mod on [curseforge.](https://www.curseforge.com/minecraft/mc-mods/e
 ## Features
 * [Dodging](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Dodging)
 * Feathers
-* Armored Feathers
+* Steel Feathers
 * Potions
 * Enchantments
 * Mod Config
