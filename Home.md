@@ -13,3 +13,5 @@ Download the mod on [curseforge.](https://www.curseforge.com/minecraft/mc-mods/e
 * Enchantments
 * Particle Effects
 
+## Feature Requests and Bug Reporting
+Found an issue or want me to add something new? Post a feature request/issue [here](https://github.com/romanpretty/ElenaiDodge2.0/issues) so I can take a look!
