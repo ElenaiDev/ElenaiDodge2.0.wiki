@@ -8,4 +8,4 @@ Steel Feathers are the gray feathers shown above. The heavier the armor you wear
 
 A tooltip will appear under each armor displaying its weight!
 
-Armor Weights can be altered in the Mod Config, where you can add additional armors from other mods!
+Armor Weights can be altered in the [Mod Config](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Mod-Config), where you can add additional armors from other mods!
