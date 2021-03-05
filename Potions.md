@@ -40,6 +40,6 @@ Gives the **Forceful** effect. This increases the distance the player will dodge
 * Recipe: Feather + Swiftness Potion
 
 ### Feeble
-Gives the **Feeble** effect. This increases the distance the player will dodge.
+Gives the **Feeble** effect. This decreases the distance the player will dodge.
 
 * Recipe: Feather + Slowness Potion
