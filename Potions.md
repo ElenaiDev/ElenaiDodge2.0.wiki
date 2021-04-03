@@ -43,3 +43,8 @@ Gives the **Forceful** effect. This increases the distance the player will dodge
 Gives the **Feeble** effect. This decreases the distance the player will dodge.
 
 * Recipe: Feather + Slowness Potion
+
+### Replenishment
+Gives the **Replenishment** effect. This increases the player's feather regeneration speed.
+
+* Recipe: Golden Feathery Ingot + Regeneration Potion
