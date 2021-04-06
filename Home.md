@@ -6,6 +6,10 @@ Elenai Dodge 2 is a seamlessly integrated dodge mechanic for Minecraft created b
 ## Downloads
 Download the mod on [curseforge.](https://www.curseforge.com/minecraft/mc-mods/elenai-dodge-2)
 
+## Installation
+Simply drag and drop the mod downloaded from the files section [here](https://www.curseforge.com/minecraft/mc-mods/elenai-dodge-2/files) into your mods folder after installing [Minecraft Forge](files.minecraftforge.net).
+The mods folder is located at  ```%appdata%/.minecraft/mods```.
+
 ## Features
 * [Dodging](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Dodging)
 * [Feathers](https://github.com/romanpretty/ElenaiDodge2.0/wiki/Feathers)
